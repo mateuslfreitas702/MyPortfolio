@@ -12,3 +12,9 @@
 - Essa pagina contem todos os meus certificados
 ### JavaScript Essentials 1
 -Curso online oferecido pela Cisco Networking Academy, onde se aprende o basico de JavaScript ate tratamento de erro.
+
+## Navegação entre as paginas
+- No conto superios direito tem um botão que leva pra pagina referente ao que ao que estar escrito nele
+## Contato
+- No canto inferior esquerdo, tem duas logos sendo a logo do linkedin e a do github respectivamente.
+- ao clicar nelas, elas vão levar a minha conta das respectivas redes
