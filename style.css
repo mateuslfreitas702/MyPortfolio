@@ -144,11 +144,26 @@ h2{
     gap: 3rem;
 
 }
+.conteiner5{
+     display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2rem;
+
+}
 .texto_fundo{
     padding: 0.5rem;
     background-color: var(--cor-cartao);
     border-radius: 1rem;
     width: 30rem;
+    border: 0.2rem solid var(--cor-borda);
+}
+.texto_fundo2{
+    padding: 0.5rem;
+    background-color: var(--cor-cartao);
+    border-radius: 1rem;
+    width: 60rem;
     border: 0.2rem solid var(--cor-borda);
 }
 .minhafoto{
@@ -170,6 +185,45 @@ h2{
     padding: 0.45rem;
     background-color: var(--cor-azul-principal);
     border-radius: 15rem;
+}
+
+.nomeProjeto{
+    margin: 2rem 0 2rem 1.5rem;
+    font-size: 2.5rem;
+}
+.insnew{
+    text-decoration-color: var(--cor-borda);
+    text-decoration-thickness: 0.35rem;
+
+}
+.imagem{
+    width: 27rem;
+    height: 27rem;
+    border-radius: 2rem;
+    border: 0.3rem solid var(--cor-borda);
+}
+.imagem2{
+    width: 28rem;
+    height: 21rem;
+    border-radius: 2rem;
+    border: 0.3rem solid var(--cor-azul-principal);
+}
+.topico{
+    font-size: 2rem;
+}
+.bordaAzul{
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: auto;
+    border: 0.2rem solid var(--cor-azul-principal);
+}
+.certificados{
+    margin: 3rem 2rem 1rem 2rem;
+}
+.certificado_texto{
+    text-align: justify;
+    font-size: 1rem;
+    
 }
 
 
