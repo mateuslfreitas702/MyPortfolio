@@ -128,6 +128,22 @@ h2{
     align-items: center;
     gap: 2rem;
 }
+.conteiner3{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+
+}
+.conteiner4{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3rem;
+
+}
 .texto_fundo{
     padding: 0.5rem;
     background-color: var(--cor-cartao);
@@ -155,3 +171,5 @@ h2{
     background-color: var(--cor-azul-principal);
     border-radius: 15rem;
 }
+
+
