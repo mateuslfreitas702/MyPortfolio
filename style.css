@@ -142,14 +142,14 @@ h2{
     justify-content: center;
     align-items: flex-start;
     gap: 3rem;
-
+    margin: 2rem 1rem 2rem 1rem;
 }
 .conteiner5{
      display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    align-items: center;
-    gap: 2rem;
+    align-items: flex-start;
+    gap: 1.5rem;
 
 }
 .texto_fundo{
@@ -224,6 +224,16 @@ h2{
     text-align: justify;
     font-size: 1rem;
     
+}
+
+#data{
+    color:var(--cor-azul-principal);
+    font-size: 1.75rem;
+    
+}
+#hora{
+    color:var(--cor-azul-principal);
+    font-size: 1.75rem;
 }
 
 
